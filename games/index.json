@@ -31,25 +31,25 @@
    "standings": [
     {
      "player": "j",
-     "value": 62.54
-    },
-    {
-     "player": "s",
-     "value": 55.75
+     "value": 61.85
     },
     {
      "player": "a",
-     "value": 54.8
+     "value": 56.57
+    },
+    {
+     "player": "s",
+     "value": 55.53
     },
     {
      "player": "h",
-     "value": 48.48
+     "value": 49.05
     }
    ],
    "last": [
     "h"
    ],
-   "updated": "2026-12-17T21:16:38Z"
+   "updated": "2026-12-18T15:48:23Z"
   },
   {
    "id": "2026-Q3",
